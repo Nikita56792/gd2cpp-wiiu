@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://checked_signal_fixture.gd" id="1"]
+
+[node name="SignalFixture" type="Node"]
+script = ExtResource("1")
+
+[connection signal="step" from="." to="." method="on_step" flags=6 binds=["fixture"]]
+[connection signal="step" from="." to="." method="on_idle" flags=7 binds=["idle"]]
+[connection signal="idle_completed" from="." to="." method="on_idle_completed" flags=3]
