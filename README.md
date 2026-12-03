@@ -106,3 +106,9 @@ python3 -m unittest discover -s tests -p "test_*.py"
 ## Legal Notice
 
 This repository contains only original build tools, transpiler code, and synthetic test fixtures. No copyrighted game scripts, textures, meshes, fonts, or audio assets are included. Users must supply their own legally obtained game files when running this pipeline.
+
+## License
+
+Released under the **MIT License** — see [LICENSE](LICENSE).
+
+This software is provided **"AS IS"**, without warranty of any kind, express or implied. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability arising from its use.
